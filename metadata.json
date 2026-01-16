@@ -1,0 +1,8 @@
+{
+  "name": "NeonPrompt ULTRA",
+  "description": "Uma ferramenta profissionais de alta qualidade para criação de prompts com IA para geração de imagens e videos. Crie prompts complexos com análise em tempo real, predefinições e integração direta com a IA Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
